@@ -1,0 +1,6 @@
+{
+  "name": "BossX",
+  "description": "BossX Token (TRC-20) cryptocurrency education hub, smart-contract tokenomics, and MasterAccess validator reward ecosystem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
